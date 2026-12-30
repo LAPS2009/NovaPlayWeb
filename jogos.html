@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/IconeNovaPlay.png">
+    <title>NovaPlay - Jogos</title>
+    <script>
+        if (localStorage.getItem("idioma") === "en") {
+            document.documentElement.classList.add("a-traduzir");
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <img src="images/IconeNovaPlay.png" alt="" class="logo-header">
+            Nova<span>Play</span>
+        </h1>
+        <nav>
+            <a href="index.html" id="menuInicio">Início</a>
+            <a href="sobre.html" id="menuSobre">Sobre nós</a>
+            <a href="jogos.html" id="menuJogos">Jogos</a>
+            <a href="download.html" id="menuDownload">Download</a>
+        </nav>
+
+        <div class="idiomas">
+            <img src="images/Bandeira_PT.png" alt="Português" onclick="alterarIdioma('pt')">
+            <img src="images/Bandeira_UK.png" alt="English" onclick="alterarIdioma('en')">
+        </div>
+    </header>
+
+    <section id="jogos">
+        <h2 id="tituloJogos">Biblioteca de jogos</h2>
+        <p class="slogan" id="descricaoJogos">Descobre a tua próxima aventura.</p>
+
+        <div class="caixa-biblioteca">
+            <div class="pesquisa-jogos">
+                <input type="text" id="pesquisaJogos" placeholder="Pesquisar jogos..." oninput="pesquisarJogos()">
+            </div>
+
+            <div class="biblioteca">
+                <div class="cartao-jogo">
+                    <img src="images/LostHorizon.png" alt="Lost Horizon">
+
+                    <div class="info-jogo">
+                        <h3>Lost Horizon</h3>
+                        <p id="generoJogo">Aventura · Exploração</p>
+                        <p class="estado-jogo" id="estadoJogo">Em desenvolvimento</p>
+
+                        <a href="losthorizon.html" id="verJogo">Ver jogo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-conteudo">
+
+            <div class="footer-logo">
+                <img src="images/IconeNovaPlay.png" alt="">
+                <h2>Nova<span>Play</span></h2>
+            </div>
+
+            <div class="footer-contacto">
+                <i class="fa-solid fa-envelope"></i>
+                <span>novaplay.contact.pt@gmail.com</span>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p id="direitosAutor">
+            © 2026 NovaPlay. Todos os direitos reservados.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/IconeNovaPlay.png">
+    <title>NovaPlay - Lost Horizon</title>
+    <script>
+        if (localStorage.getItem("idioma") === "en") {
+            document.documentElement.classList.add("a-traduzir");
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <img src="images/IconeNovaPlay.png" alt="" class="logo-header">
+            Nova<span>Play</span>
+        </h1>
+        <nav>
+            <a href="index.html" id="menuInicio">Início</a>
+            <a href="sobre.html" id="menuSobre">Sobre nós</a>
+            <a href="jogos.html" id="menuJogos">Jogos</a>
+            <a href="download.html" id="menuDownload">Download</a>
+        </nav>
+
+        <div class="idiomas">
+            <img src="images/Bandeira_PT.png" alt="Português" onclick="alterarIdioma('pt')">
+            <img src="images/Bandeira_UK.png" alt="English" onclick="alterarIdioma('en')">
+        </div>
+    </header>
+
+    <section id="losthorizon">
+        <h2>Lost Horizon</h2>
+
+        <p class="slogan" id="sloganLostHorizon">Uma ilha. Uma aventura. Muitos mistérios.</p>
+
+        <img src="images/LostHorizon.png" alt="Lost Horizon" class="imagem-jogo">
+
+        <div class="sobre-jogo">
+            <h3 id="tituloSobreJogo">Sobre o jogo</h3>
+
+            <p id="descricaoSobreJogo">
+                Após um naufrágio, Chloe encontra-se numa ilha
+                desconhecida, repleta de mistérios e desafios.
+                Para regressar a casa, terá de explorar a ilha,
+                recolher recursos, resolver puzzles e reparar
+                o seu barco.
+            </p>
+        </div>
+
+        <h3 id="tituloCaracteristicas">Características do jogo</h3>
+
+        <div class="caracteristicas-jogo">
+
+            <div>
+                <i class="fa-solid fa-compass icone"></i>
+                <h4 id="tituloExploracao">Exploração</h4>
+                <p id="descricaoExploracao">Descobre diferentes biomas e os segredos da ilha.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-shield-halved icone"></i>
+                <h4 id="tituloCombate">Combate em tempo real</h4>
+                <p id="descricaoCombate">Enfrenta inimigos ao longo da aventura.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-puzzle-piece icone"></i>
+                <h4 id="tituloPuzzles">Puzzles</h4>
+                <p id="descricaoPuzzles">Resolve enigmas para desbloquear novas áreas.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-tree icone"></i>
+                <h4 id="tituloRecursos">Recolha de recursos</h4>
+                <p id="descricaoRecursos">Recolhe materiais para sobreviver e progredir.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-scroll icone"></i>
+                <h4 id="tituloMissoes">Missões</h4>
+                <p id="descricaoMissoes">Completa objetivos para avançar na história.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-trophy icone"></i>
+                <h4 id="tituloConquistas">Conquistas</h4>
+                <p id="descricaoConquistas">Desbloqueia conquistas durante a aventura.</p>
+            </div>
+
+        </div>
+
+        <div class="informacoes-jogo">
+            <h3 id="tituloInformacoes">Informações do jogo</h3>
+
+            <p>
+                <strong id="labelGenero">Género:</strong>
+                <span id="infoGenero">Aventura e exploração</span>
+            </p>
+
+            <p>
+                <strong id="labelPlataforma">Plataforma:</strong>
+                Windows
+            </p>
+
+            <p>
+                <strong id="labelIdiomas">Idiomas:</strong>
+                <span id="infoIdiomas">Português e Inglês</span>
+            </p>
+
+            <p>
+                <strong id="labelEstilo">Estilo:</strong>
+                2D Pixel Art
+            </p>
+
+            <p>
+                <strong id="labelEstado">Estado:</strong>
+                <span id="infoEstado">Em desenvolvimento</span>
+            </p>
+
+            <p>
+                <strong id="labelVersao">Versão:</strong>
+                Alpha 0.1.0
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-conteudo">
+
+            <div class="footer-logo">
+                <img src="images/IconeNovaPlay.png" alt="">
+                <h2>Nova<span>Play</span></h2>
+            </div>
+
+            <div class="footer-contacto">
+                <i class="fa-solid fa-envelope"></i>
+                <span>novaplay.contact.pt@gmail.com</span>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p id="direitosAutor">
+            © 2026 NovaPlay. Todos os direitos reservados.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
