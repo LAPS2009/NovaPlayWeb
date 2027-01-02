@@ -51,18 +51,21 @@ function traduzirInicio(idioma) {
 
 function traduzirCabecalhoRodape(idioma) {
 
+    const anoAtual = new Date().getFullYear();
+
     if (idioma === "pt") {
         document.getElementById("menuInicio").textContent = "Início";
         document.getElementById("menuSobre").textContent = "Sobre nós";
         document.getElementById("menuJogos").textContent = "Jogos";
         document.getElementById("menuDownload").textContent = "Download";
-        document.getElementById("direitosAutor").textContent = "© 2026 NovaPlay. Todos os direitos reservados.";
+        document.getElementById("direitosAutor").textContent = `© ${anoAtual} NovaPlay. Todos os direitos reservados.`;
+
     } else if (idioma === "en") {
         document.getElementById("menuInicio").textContent = "Home";
         document.getElementById("menuSobre").textContent = "About us";
         document.getElementById("menuJogos").textContent = "Games";
         document.getElementById("menuDownload").textContent = "Download";
-        document.getElementById("direitosAutor").textContent = "© 2026 NovaPlay. All rights reserved.";
+        document.getElementById("direitosAutor").textContent = `© ${anoAtual} NovaPlay. All rights reserved.`;
     }
 }
 
